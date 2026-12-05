@@ -3,8 +3,8 @@ import PackageDescription
 
 // MARK: - Release Configuration
 // Updated automatically by CI when publishing a new release
-let version = "0.21.0"
-let checksum = "8a784f5d29e8aa2d5658b6f8dc83998ecce56bf1e9dba115f18b54f11134098e"
+let version = "0.22.0"
+let checksum = "56c54575c06b93ab9b59e7ad588497d6f127bb79ec6d513a577c616b5837748d"
 
 let package = Package(
     name: "AmplySDK",
